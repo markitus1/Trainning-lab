@@ -1,4 +1,4 @@
-const C='training-lab-v92';
+const C='training-lab-v93';
 const ASSETS=['./','./index.html','./manifest.json','./icon.png','./icon512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(ASSETS.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'}))))));
 self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')e.waitUntil(self.skipWaiting())});
