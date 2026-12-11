@@ -136,7 +136,24 @@ function parseVoiceSet(raw) {
     (Object.hasOwn(values,'kg')&&(!Number.isFinite(values.kg)||values.kg<0))) return null;
   return {w:Object.hasOwn(values,'kg')?String(values.kg):null,r:String(values.reps),e:String(values.rir)};
 }
-let voiceListening=null;
+function lastVoiceWeight(session,exercise,j,sessionKey){
+  const lastDone=sets=>sets.findLast(t=>t.done);
+  let last=lastDone(exercise.sets.slice(0,j));
+  if(!last){
+    const sessions=Object.entries(db);
+    const slot=sessions.findIndex(([k])=>k===sessionKey);
+    const newestFirst=sessions
+      .filter(([k,x],pos)=>k!==sessionKey&&!x.cancelled&&
+        (x.date<session.date||(x.date===session.date&&x.finished&&pos<slot)))
+      .reverse().sort((a,b)=>b[1].date.localeCompare(a[1].date));
+    for(const [,candidate] of newestFirst){
+      const match=candidate.ex.findLast(x=>x.name===exercise.name&&x.unit===exercise.unit&&x.sets.some(t=>t.done));
+      if(match){last=lastDone(match.sets);break;}
+    }
+  }
+  return last&&valid(last.w)&&+last.w>=0?String(last.w):null;
+}
+let voiceListening=null,voiceLanguage='ca-ES';
 function stopSetVoice(){
   if(!voiceListening)return;
   const r=voiceListening;voiceListening=null;
@@ -148,43 +165,63 @@ function attachLiveVoice(i,j){
   const panel=document.getElementById('voice-set');
   if(!panel)return;
   const s=current(),e=s.ex[i],t=e.sets[j],targetKey=key();
-  const open=panel.querySelector('[data-open]'),body=panel.querySelector('[data-body]');
+  const listen=panel.querySelector('[data-listen]'),options=panel.querySelector('[data-options]'),body=panel.querySelector('[data-body]');
   const transcript=panel.querySelector('textarea'),read=panel.querySelector('[data-read]');
-  const listen=panel.querySelector('[data-listen]'),apply=panel.querySelector('[data-apply]');
+  const apply=panel.querySelector('[data-apply]');
   const status=panel.querySelector('[data-status]'),language=panel.querySelector('select');
   const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
   const onTarget=()=>panel.isConnected&&page==='live'&&key()===targetKey&&current()===s&&!s.finished&&s.ex[i]===e&&e.sets[j]===t&&!t.done;
   let pending=null;
+  const available=Boolean(Speech&&window.isSecureContext);
   const reset=()=>{pending=null;apply.disabled=true;};
+  const restart=()=>{listen.disabled=false;read.disabled=false;};
+  const setExpanded=expanded=>{
+    body.hidden=!expanded;
+    options.setAttribute('aria-expanded',String(expanded));
+  };
+  const fallback=()=>{
+    status.textContent='El micròfon integrat no està disponible aquí. Pots dictar amb el teclat o escriure la frase.';
+    transcript.focus();
+  };
   const preview=()=>{
     reset();
     if(!onTarget())return;
     const next=parseVoiceSet(transcript.value);
     if(!next){status.textContent='No ho he pogut interpretar. Prova «80 quilos, 5 repeticions, RIR 2».';return;}
-    const weight=next.w??t.w;
+    const inherited=next.w===null?lastVoiceWeight(s,e,j,targetKey):null;
+    const currentWeight=valid(t.w)&&+t.w>=0?String(t.w):'';
+    const weight=next.w??inherited??currentWeight;
     pending={...next,w:weight};
-    status.textContent=(weight!==''?weight+' kg · ':'Sense càrrega indicada · ')+next.r+' repeticions · RIR '+next.e;
+    const caption=weight===''?'Pes no indicat':
+      weight.replace('.',',')+' kg'+(inherited!==null?' (última sèrie)':next.w===null?' (camp actual)':'');
+    status.textContent=caption+' · '+next.r+' repeticions · RIR '+next.e;
     apply.disabled=false;
   };
-  open.addEventListener('click',()=>{
-    body.hidden=!body.hidden;open.setAttribute('aria-expanded',String(!body.hidden));
-    if(body.hidden){stopSetVoice();reset();listen.disabled=!Speech||!window.isSecureContext;read.disabled=false;status.textContent='';}
-    else if(!Speech||!window.isSecureContext) {
-      status.textContent='El micròfon integrat no està disponible aquí. Pots dictar amb el teclat o escriure la frase.';
-      transcript.focus();
+  options.addEventListener('click',()=>{
+    const opening=body.hidden;
+    setExpanded(opening);
+    if(opening){
+      if(!available)fallback();
+      else transcript.focus();
+    }else{
+      stopSetVoice();reset();restart();status.textContent='';
     }
   });
-  listen.disabled=!Speech||!window.isSecureContext;
-  transcript.addEventListener('input',reset);
+  language.value=voiceLanguage;
+  language.addEventListener('change',()=>{
+    if(['ca-ES','es-ES'].includes(language.value))voiceLanguage=language.value;
+  });
+  transcript.addEventListener('input',()=>{stopSetVoice();restart();reset();status.textContent='';});
   read.addEventListener('click',preview);
   listen.addEventListener('click',()=>{
-    if(!Speech||!onTarget())return;
+    if(!onTarget())return;
+    setExpanded(true);
+    if(!available){fallback();return;}
     stopSetVoice();reset();
-    const restart=()=>{listen.disabled=false;read.disabled=false;};
     let session;
     try{
       session=new Speech();voiceListening=session;
-      session.lang=language.value;session.continuous=false;session.interimResults=false;session.maxAlternatives=1;
+      session.lang=voiceLanguage;session.continuous=false;session.interimResults=false;session.maxAlternatives=1;
       session.onresult=(ev)=>{
         if(!onTarget()||voiceListening!==session)return;
         const result=ev.results[ev.resultIndex??0]?.[0]?.transcript;
@@ -223,7 +260,7 @@ function attachLiveVoice(i,j){
 }
 function liveVoiceMarkup(e){
   if(e.unit!=='kg'||scale(e)!=='RIR')return '';
-  return `<div class="voice-set" id="voice-set"><button class="alt" type="button" aria-expanded="false" aria-controls="voice-options" data-open>🎙 Registrar per veu</button><div id="voice-options" data-body hidden><div class="row"><label>Idioma del dictat<select><option value="ca-ES">Català</option><option value="es-ES">Castellà</option></select></label><button type="button" data-listen>Escoltar</button></div><p class="muted">El servei de veu del navegador pot requerir internet. Training Lab no desa l’àudio. Si no funciona, fes servir el dictat del teclat.</p><label>Frase de la sèrie<textarea rows="2" maxlength="250" placeholder="80 quilos, 5 repeticions, RIR 2"></textarea></label><div class="quick"><button class="alt" type="button" data-read>Interpretar frase</button><button type="button" data-apply disabled>Confirmar i desar sèrie</button></div><p class="muted" role="status" aria-live="polite" data-status></p></div></div>`;
+  return `<div class="voice-set" id="voice-set"><div class="quick"><button type="button" aria-controls="voice-options" data-listen>🎙 Dictar la sèrie</button><button class="alt" type="button" aria-expanded="false" aria-controls="voice-options" data-options>Text i idioma</button></div><p class="muted">El servei de veu del navegador pot requerir internet. Training Lab no desa l’àudio.</p><div id="voice-options" data-body hidden><label>Idioma del dictat<select><option value="ca-ES">Català</option><option value="es-ES">Castellà</option></select></label><label>Frase de la sèrie<textarea rows="2" maxlength="250" placeholder="80 quilos, 5 repeticions, RIR 2"></textarea></label><div class="quick"><button class="alt" type="button" data-read>Interpretar frase</button><button type="button" data-apply disabled>Confirmar i desar sèrie</button></div><p class="muted" role="status" aria-live="polite" data-status></p></div></div>`;
 }
 
 type=scheduled(date);
