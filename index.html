@@ -1,7 +1,74 @@
 <!doctype html><html lang="ca"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#252923"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>Training Lab</title><style>*{box-sizing:border-box} :root{color-scheme:light;--ink:#252923;--muted:#656b61;--paper:#f5f3ed;--accent:#d9ed9b;--line:#deded4}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:680px;margin:auto;padding:24px 18px 110px}header{padding:10px 0 20px;border-bottom:1px solid var(--line);margin-bottom:20px}header small{font-size:11px;letter-spacing:2px;font-weight:700;color:var(--muted)}h1{font-size:42px;letter-spacing:-2.5px;line-height:1;margin:8px 0}h2{font-size:23px;letter-spacing:-.7px;margin:22px 0 12px}header p{font-size:13px;color:var(--muted);margin:10px 0 0}section,article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;margin:10px 0}section h2:first-child{margin-top:0}label{display:block;font-size:13px;font-weight:650;margin:9px 0}input,select,textarea,button{font:inherit;border:1px solid #d5d8ce;border-radius:10px;padding:11px;max-width:100%;min-width:0}input,select,textarea{width:100%;background:#fafaf7;color:var(--ink);margin-top:5px;min-height:44px}input:focus,select:focus,textarea:focus{outline:2px solid #718b3f;outline-offset:1px}button{background:#272e25;color:#fff;border:0;cursor:pointer;font-weight:650;min-height:44px}button.alt{background:#eeefe8;color:var(--ink)}nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:center;gap:3px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-top:1px solid var(--line);z-index:5}nav button{flex:1;max-width:132px;background:transparent;color:var(--muted);font-size:11px;padding:6px 2px;display:grid;justify-items:center;gap:3px}nav button.active{background:var(--accent);color:var(--ink)}nav svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.row{display:flex;gap:10px;align-items:center}.row>*{flex:1;min-width:0}.sets{display:grid;grid-template-columns:24px repeat(3,minmax(0,1fr)) 32px;gap:6px;align-items:center;margin:7px 0}.sets input[type=checkbox]{width:26px;height:26px;min-height:0;accent-color:#536b2d;margin:0}.sets input{padding:8px 5px;text-align:center;margin:0;font-variant-numeric:tabular-nums}.sets:has(input:checked){background:#eff5df;border-radius:8px}textarea{resize:vertical}summary{cursor:pointer;font-weight:700;font-size:17px;padding:4px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:22px;font-weight:400}details[open]>summary:after{content:'−'}canvas{width:100%;height:auto}.muted{color:var(--muted);font-size:13px}.session-top{background:#e5edcf;border:0;padding:20px}.session-top h2{font-size:29px;margin:0 0 6px}.progress-track{height:7px;background:#d1d9bd;border-radius:10px;overflow:hidden;margin:12px 0 5px}.progress-track span{display:block;height:100%;background:#536b2d}.count{font-size:12px;color:var(--muted);font-weight:500;margin-left:auto}.primary{width:100%;margin-top:12px}.quick{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.quick button{font-size:13px}.prev{background:#f2f3ec;padding:10px;border-radius:8px}.sets input::placeholder{color:#777} @media(max-width:380px){main{padding-left:12px;padding-right:12px}section,article{padding:12px}}
 main{max-width:900px}header{border:0;margin-bottom:8px}header h1{font-size:clamp(34px,6vw,48px)}.hero{background:#26382d;color:#fff;border:0;padding:24px;border-radius:22px}.hero h2{margin:4px 0;font-size:30px;color:#fff}.hero .muted{color:#d0dfd1}.hero button{background:#d9ed9b;color:#243124}.actiongrid,.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.actiongrid button{width:100%;text-align:left;padding:14px;white-space:normal}.actiongrid button small{display:block;font-weight:400;font-size:12px;margin-top:3px}.metrics article{margin:0;padding:14px}.metrics strong{display:block;font-size:clamp(20px,5vw,30px);letter-spacing:-1px}.metrics small{color:var(--muted)}.daylist{display:grid;gap:8px}.dayitem{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);border-radius:12px;padding:10px}.dayitem.selected{border:2px solid #6b8540;background:#f0f5e4}.dayitem button{flex-shrink:0}.dayitem div{min-width:0;overflow-wrap:anywhere}.weekstrip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.weekstrip button{padding:8px 1px;font-size:11px;background:#eeefe8;color:var(--ink)}.weekstrip button.sel{background:#26382d;color:white}.weekstrip b{display:block;font-size:16px}.pill{display:inline-block;background:#e6ecd9;color:#35442a;border-radius:99px;padding:4px 9px;font-size:12px}.barrow{display:grid;grid-template-columns:minmax(75px,110px) minmax(0,1fr) 60px;align-items:center;gap:8px;margin:9px 0;font-size:12px}.bartrack{height:13px;border-radius:7px;background:#edf0e7;overflow:hidden}.bartrack i{display:block;height:100%;background:#78954b;border-radius:7px}.guide{background:#f2f5e9;padding:10px;border-radius:10px;font-size:13px}.guide summary{font-size:13px}.picker{border:2px solid #9db66a}.picker .quick button{flex:1 1 40%;text-align:left}.tabs{display:flex;gap:6px;margin:12px 0}.tabs button{flex:1}.tabs .selected{background:#d9ed9b;color:#26382d}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 5px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}nav button{font-size:10px}button:disabled{opacity:.45;cursor:not-allowed} @media(min-width:650px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}} @media(max-width:380px){.sets{grid-template-columns:19px repeat(3,minmax(0,1fr)) 25px;gap:3px}.sets input{font-size:14px}.dayitem button{font-size:12px}}
 .update-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:12px}.update-tools button{font-size:12px;padding:8px 12px}.update-notice{background:#e5edcf;border:1px solid #9db66a;border-radius:16px;padding:16px;margin:12px 0}.update-notice h2{margin:0 0 6px;font-size:20px}.update-notice p{margin:6px 0 12px}.update-notice[hidden]{display:none}.update-status{font-size:12px;color:var(--muted);margin:5px 0}
-.coach{background:#e5edcf;border-color:#c3d3a6}.coach button{margin:4px}.coachhint{background:#eff4df;padding:10px;border-radius:10px;font-size:13px}.timer{font-size:52px;font-weight:750;font-variant-numeric:tabular-nums;text-align:center}.calendarline{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.calendarline button{min-width:80px}.calendarline small{display:block;color:var(--muted)}.live-start{margin-bottom:10px}.recovery select{min-height:44px}.manual-panel{margin:10px 0;padding:10px 12px;background:#f0f5e4;border:1px solid #c9d7af;border-radius:12px}.manual-top,.manual-steps,.manual-steps>div,.manual-rir{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.manual-top{justify-content:space-between;gap:8px}.manual-steps,.manual-rir{margin-top:7px}.manual-steps{gap:7px 14px}.manual-panel button{min-width:44px;min-height:44px;padding:6px;font-size:13px;background:#fff;color:var(--ink);border:1px solid #c9d7af}.manual-panel button[aria-pressed="true"]{background:#26382d;color:#fff;border-color:#26382d}.manual-panel span{font-size:13px;font-weight:650}.manual-status{margin:3px 0 0}.manual-status:empty{display:none}.sets.next-manual-set{background:#f0f5e4;outline:2px solid #718b3f;border-radius:8px}.manual-next-label{grid-column:1/-1;padding:0 6px 3px;color:#435a2c;font-size:11px;font-weight:700}</style><main><header><small>EL TEU DIARI ESPORTIU</small><h1>Training Lab</h1><p id="status">Cada sessió compta.</p><div class="update-tools"><small>VERSIÓ 9.4</small><button class="alt" id="check-update" type="button">Comprovar actualitzacions</button></div><div class="update-status" id="update-status" role="status" aria-live="polite"></div></header><aside id="update-notice" class="update-notice" hidden><h2>Nova versió disponible</h2><p>Actualitza quan hagis acabat de registrar l'activitat. Els entrenaments desats es mantenen al dispositiu.</p><div class="row"><button id="apply-update" type="button">Actualitzar ara</button><button id="later-update" class="alt" type="button">Més tard</button></div></aside><div id="view"></div></main><nav><button data-page="plan" onclick="show('plan')"><svg viewBox="0 0 24 24"><path d="M4 20V4h16v16zM8 9h8M8 13h8"/></svg>Pla</button><button data-page="today" onclick="show('today')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>Avui</button><button data-page="history" onclick="show('history')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 1 3 7M3 5v7h7m2-5v5l4 2"/></svg>Historial</button><button data-page="progress" onclick="show('progress')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M6 15l5-5 4 3 6-7"/></svg>Evolució</button><button data-page="settings" onclick="show('settings')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="15" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></svg>Dades</button><button data-page="import" onclick="show('import')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Importar</button></nav><script>
+.coach{background:#e5edcf;border-color:#c3d3a6}.coach button{margin:4px}.coachhint{background:#eff4df;padding:10px;border-radius:10px;font-size:13px}.timer{font-size:52px;font-weight:750;font-variant-numeric:tabular-nums;text-align:center}.calendarline{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.calendarline button{min-width:80px}.calendarline small{display:block;color:var(--muted)}.live-start{margin-bottom:10px}.recovery select{min-height:44px}.manual-panel{margin:10px 0;padding:10px 12px;background:#f0f5e4;border:1px solid #c9d7af;border-radius:12px}.manual-top,.manual-steps,.manual-steps>div,.manual-rir{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.manual-top{justify-content:space-between;gap:8px}.manual-steps,.manual-rir{margin-top:7px}.manual-steps{gap:7px 14px}.manual-panel button{min-width:44px;min-height:44px;padding:6px;font-size:13px;background:#fff;color:var(--ink);border:1px solid #c9d7af}.manual-panel button[aria-pressed="true"]{background:#26382d;color:#fff;border-color:#26382d}.manual-panel span{font-size:13px;font-weight:650}.manual-status{margin:3px 0 0}.manual-status:empty{display:none}.sets.next-manual-set{background:#f0f5e4;outline:2px solid #718b3f;border-radius:8px}.manual-next-label{grid-column:1/-1;padding:0 6px 3px;color:#435a2c;font-size:11px;font-weight:700}:root{--focus-dark:#172f21;--focus-ink:#203c2b;--focus-paper:#f3f0e9;--focus-accent:#d0e98e}
+body:has(.focus-agenda){background:var(--focus-paper);color:var(--focus-dark)}
+body:has(.focus-agenda) main{max-width:690px;padding:12px 14px 96px}
+body:has(.focus-agenda) header{display:flex;justify-content:space-between;gap:0 10px;align-items:center;flex-wrap:wrap;padding:0 10px;margin:0;border:0}
+body:has(.focus-agenda) header>small,body:has(.focus-agenda) header>#status,body:has(.focus-agenda) header .update-status:empty{display:none}
+body:has(.focus-agenda) header h1{font-size:clamp(19px,5.2vw,28px);color:var(--focus-dark);text-transform:uppercase;letter-spacing:-.045em;line-height:1.04;font-weight:850;margin:4px 0}
+body:has(.focus-agenda) header .update-tools{margin:0;color:#45584b}
+body:has(.focus-agenda) header .update-tools button{min-height:40px;padding:4px 8px;font-size:11px}
+body:has(.focus-agenda) header .update-tools small{font-size:11px;letter-spacing:0}
+body:has(.focus-session) nav{padding:6px 9px calc(6px + env(safe-area-inset-bottom));background:#f3f0e9;border-color:#e4dfd4;gap:5px}
+body:has(.focus-session) nav button{font-size:14px;color:var(--focus-dark);padding:4px;min-height:49px;font-weight:550;gap:2px;max-width:160px}
+body:has(.focus-session) nav button.active{background:transparent;font-weight:850}
+body:has(.focus-session) nav button.active svg{stroke-width:2.25}
+body:has(.focus-session) nav button[data-page="settings"],body:has(.focus-session) nav button[data-page="import"]{display:none}
+body:has(.focus-session) nav svg{height:22px;width:22px;stroke-width:1.95}
+.focus-session.session-top{background:transparent;padding:0 10px;margin:19px 0 16px;display:grid;gap:3px;align-items:baseline}
+.focus-session small:first-child{display:none}
+.focus-session h2{font-size:clamp(42px,11vw,66px);font-weight:850;color:var(--focus-dark);letter-spacing:-.047em;line-height:1.03;margin:0}
+.focus-session #sessionCount{font-size:clamp(17px,4.9vw,23px);font-weight:500;color:var(--focus-dark);line-height:1.25}
+.focus-session .progress-track{margin:5px 0 0;height:9px;border-radius:40px;background:#d2d0c7}
+.focus-session .progress-track span{background:#244230;border-radius:inherit}
+.focus-session .pill{justify-self:start}
+.focus-announcement{font-size:13px;color:var(--focus-dark);margin:0 0 7px}
+.focus-announcement:empty{margin:0}
+.focus-exercise{position:relative;padding:1px 13px;margin:6px 0;border:0;border-radius:12px;background:#fff}
+.focus-exercise.active-exercise{padding:10px 11px 12px;margin:0 0 11px;border-radius:14px}
+.focus-exercise>details>summary{min-height:44px;font-size:clamp(16px,4.35vw,23px);font-weight:850;color:var(--focus-dark);gap:6px}
+.focus-exercise .count{font-size:inherit;font-weight:800;color:#25402f}
+.focus-exercise>details>summary:after,.focus-agenda>summary:after,.focus-more>summary:after,.focus-finish>summary:after{content:'›';font-size:1.35em;font-weight:600;line-height:1}
+.focus-exercise>details[open]>summary:after,.focus-agenda[open]>summary:after,.focus-more[open]>summary:after,.focus-finish[open]>summary:after{transform:rotate(90deg)}
+.focus-exercise.active-exercise>details>summary{font-size:clamp(23px,6.6vw,34px);letter-spacing:-.045em;line-height:1.1;min-height:32px;padding:0 89px 0 3px}
+.focus-exercise.active-exercise>details>summary:after,.focus-exercise.active-exercise>details>summary .count{display:none}
+.focus-history.alt{position:absolute;right:10px;top:6px;font-size:clamp(13px,3.8vw,17px);font-weight:750;background:transparent;color:var(--focus-dark);padding:4px 5px;min-height:42px}
+.focus-goal{font-size:clamp(14px,4vw,20px);margin:3px 3px 10px;line-height:1.25;color:#385044}
+.focus-tiles{background:var(--focus-accent);border-radius:10px;padding:8px 7px 9px}
+.focus-kicker{padding:0 4px;color:var(--focus-dark);font-weight:850;letter-spacing:-.02em;font-size:clamp(15px,4.3vw,21px)}
+.focus-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:5px}
+.focus-field{min-width:0;text-align:center}
+.focus-field+.focus-field{border-left:1px solid #aeca74}
+.focus-field label{margin:-2px 0 5px;text-align:center;font-size:clamp(13px,3.85vw,18px);font-weight:500}
+.focus-field input{display:block;width:100%;background:transparent;color:var(--focus-dark);font-size:clamp(27px,8.25vw,44px);font-variant-numeric:tabular-nums;font-weight:850;letter-spacing:-.055em;text-align:center;border:0;padding:0 1px;margin:0;line-height:1;min-height:41px;border-radius:5px}
+.focus-field input[aria-invalid=true]{outline:2px solid #8e3427}
+.focus-stepper{display:flex;align-items:center;justify-content:center;gap:7px;padding:0 3px}
+.focus-stepper button.focus-step{background:transparent;color:var(--focus-dark);font-size:21px;padding:0;min-height:42px;min-width:36px;display:grid;place-items:center}
+.focus-step span{height:32px;width:32px;border:1px solid #688443;border-radius:8px;display:grid;place-items:center;line-height:1}
+.focus-stepper button:disabled{opacity:.4}
+.focus-links{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 3px}
+.focus-links button.alt{background:transparent;color:#314d3e;font-weight:500;padding:3px 0;min-height:36px;font-size:clamp(12px,3.3vw,16px);text-align:left}
+.focus-links .focus-copy{text-decoration:underline;text-underline-offset:2px}
+.focus-links .focus-options{margin-left:auto;font-size:11px;color:#53675a}
+.focus-copy[hidden]{display:none}
+.focus-done{margin:0;min-height:43px;background:#244131;color:#fff;display:flex;align-items:center;justify-content:center;gap:8px;font-size:clamp(18px,5vw,23px);padding:5px;font-weight:800}
+.focus-done svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+[data-focus-status]{font-size:13px;margin:5px 0 0}[data-focus-status]:empty{margin:0}
+.focus-all{padding-top:5px}.focus-all>summary{font-size:13px;color:#4c6043;min-height:38px}
+.active-exercise .focus-all>summary{display:none}
+.focus-agenda,.focus-finish,.focus-more{background:#faf8f3;border:0;border-radius:12px;padding:0 13px;margin:9px 0}
+.focus-more[hidden]{display:none}
+.focus-agenda>summary,.focus-finish>summary,.focus-more>summary{min-height:43px;color:var(--focus-dark);font-size:clamp(15px,4vw,20px);font-weight:600;justify-content:flex-start;gap:8px}
+.focus-more>summary,.focus-finish>summary{font-size:15px}
+.focus-utilities{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 9px}
+.focus-history-entry{border-top:1px solid var(--line);padding:10px 0}.focus-history-entry ul{margin:6px 0;padding-left:20px}
+.focus-panel :focus-visible,.focus-exercise :focus-visible,.focus-agenda :focus-visible{outline:2px solid #456127;outline-offset:1px}
+@media(max-width:365px){.focus-stepper{gap:2px;padding:0 1px}.focus-stepper button.focus-step{min-width:31px}.focus-step span{width:27px;height:29px}.focus-links{gap:4px}.focus-exercise.active-exercise>details>summary{padding-right:73px}}
+@media(min-width:500px){.focus-exercise.active-exercise{padding:16px}.focus-tiles{padding:12px}.focus-fields{margin-top:10px}.focus-stepper{gap:10px}.focus-done{min-height:54px}}
+.focus-history svg{width:.85em;height:.85em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.02em}
+.focus-links .focus-options{white-space:nowrap;min-height:38px}
+</style><main><header><small>EL TEU DIARI ESPORTIU</small><h1>Training Lab</h1><p id="status">Cada sessió compta.</p><div class="update-tools"><small>VERSIÓ 9.5</small><button class="alt" id="check-update" type="button">Comprovar actualitzacions</button></div><div class="update-status" id="update-status" role="status" aria-live="polite"></div></header><aside id="update-notice" class="update-notice" hidden><h2>Nova versió disponible</h2><p>Actualitza quan hagis acabat de registrar l'activitat. Els entrenaments desats es mantenen al dispositiu.</p><div class="row"><button id="apply-update" type="button">Actualitzar ara</button><button id="later-update" class="alt" type="button">Més tard</button></div></aside><div id="view"></div></main><nav><button data-page="plan" onclick="show('plan')"><svg viewBox="0 0 24 24"><path d="M4 20V4h16v16zM8 9h8M8 13h8"/></svg>Pla</button><button data-page="today" onclick="show('today')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>Avui</button><button data-page="history" onclick="show('history')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 1 3 7M3 5v7h7m2-5v5l4 2"/></svg>Historial</button><button data-page="progress" onclick="show('progress')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M6 15l5-5 4 3 6-7"/></svg>Evolució</button><button data-page="settings" onclick="show('settings')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="white"/><circle cx="15" cy="12" r="2" fill="white"/><circle cx="10" cy="18" r="2" fill="white"/></svg>Dades</button><button data-page="import" onclick="show('import')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Importar</button></nav><script>
 const plans={ 'Upper A':[['Press neutre',3,'8–10','7–8','3-0-1'],['Dominades llastrades',4,'4–6','8','2-1-1'],['Elevacions laterals',4,'12–15','8','2-1-2'],['Rem amb suport',3,'8–12','8','2-1-1'],['Curl EZ',3,'8–12','8','2-0-2'],['Curl martell',2,'12–15','8','2-0-2']], 'Lower A':[['Pogo jumps',2,'10','6','X','contactes'],['Salt horitzontal',3,'3','6','X','cm'],['Back squat',4,'3–4','8','2-1-X'],['Kettlebell swing',4,'6','6–7','X'],['Pes mort romanès',3,'6–8','8','3-0-1'],['Farmer carry',3,'25 m','8','controlat']], 'Upper B':[['Press inclinat',3,'8–12','7–8','3-0-1'],['Elevacions laterals',3,'12–15','8','2-1-2'],['Reverse fly',4,'12–15','8','2-1-2'],['Rem unilateral',3,'10','8','2-1-1'],['Tríceps corda',3,'10–12','8','2-0-2'],['Tríceps unilateral',3,'12–15','8','2-0-2'],['Curl inclinat',2,'12','8','2-0-2']], 'Athletic Day':[['Skater jumps',3,'4/costat','6','X','cm'],['Acceleracions',4,'15 m','7–8','X','s'],['Shuttle run',3,'5-10-5 m','7','X','s'],['Bulgarian split squat',3,'6/cama','8','2-0-X'],['Hip thrust',3,'8','8','2-1-X'],['Kettlebell clean',3,'5/braç','6–7','X'],['Elevacions laterals',2,'15','8','2-1-2']],Running:[['Cursa',1,'35–45 min','3–4','—','km']],Surf:[['Surf',1,'45–75 min','3–6','—','min']],Escalada:[['Escalada',1,'45–60 min','3–6','—','min']],Lliure:[]};
 
 for(const n of ['Natació','Ciclisme','Senderisme'])plans[n]=[[n,1,'30–60 min','3–5','—','km']];
@@ -18,7 +85,7 @@ function scale(e){return e.scale||'RPE/Borg (antic)'}
 function prescription(t,d){let p=phase(d),a=plans[t].map(x=>[...x]);let main=['Dominades llastrades','Press neutre','Back squat'];return a.map(x=>{let power=/jump|salt|acceleracions|shuttle|swing|clean|ràpides/i.test(x[0]),sport=['Running','Pàdel','Surf','Escalada','Natació','Ciclisme','Senderisme','Mobilitat','Altres'].includes(t),hold=/carry|planxa/i.test(x[0]);x[6]=sport?'Borg':power?'Qualitat':hold?'RPE':'RIR';if(x[6]==='RIR'){x[3]=main.includes(x[0])?p[1]+'–'+p[2]:p[0]==='Descàrrega'?'4':p[0]==='Readaptació'?'3':p[0]==='Viatge'?'2–3':'2–3';if(main.includes(x[0]))x[2]=p[3]+'–'+p[4]}if(power)x[3]='Velocitat i tècnica';if(['Descàrrega','Readaptació'].includes(p[0])&&!sport)x[1]=Math.max(1,Math.ceil(x[1]*.65));if(t==='Lower A'&&x[0]==='Back squat'&&p[0]!=='Descàrrega')x[1]=3;if(t==='Upper A'&&new Date(d+'T12:00:00').getDay()===2)x[1]=Math.min(3,x[1]);return x})}
 function oldPlanView(){view.innerHTML=`<h2>El teu pla · 6 mesos</h2><section><label>Data<input type="date" value="${esc(date)}" onchange="date=this.value;planView()"></label><p>${esc(phase(date)[0])} · ${esc(scheduled(date))}</p><button class="primary" onclick="type=scheduled(date);show('today')">Obrir sessió prevista</button><p>Dilluns: Upper A. Dimarts: Lower A + pàdel. Dimecres: running. Dijous: Upper B. Divendres: Athletic Day. Cap de setmana flexible.</p></section>`+[['Desembre','Acumulació'],['1–24 gener','Intensificació'],['25–30 gener','Descàrrega'],['31 gener – 21 febrer','Panamà'],['22–28 febrer','Readaptació'],['Març','Reconstrucció'],['Abril','Força i potència'],['Maig','Rendiment']].map(p=>`<article><strong>${p[0]}</strong><p>${p[1]}</p></article>`).join('')}
 function changeSession(mode){let s=current();if(s.finished){alert('Sessió finalitzada. Registra una altra activitat.');return}if(mode==='add'){let n=document.querySelector('#alternative').value;type=n;render();return}if(mode==='replace'){let n=document.querySelector('#alternative').value;if(n===type)return;if(s.ex.some(e=>e.sets.some(t=>t.done||t.w||t.r))){alert('Hi ha dades registrades. Utilitza Afegir activitat.');return}if(db[date+'|'+n]){alert('Ja existeix aquesta activitat.');return}s.cancelled=true;s.notes='Substituïda per '+n;type=n;current().planned=true;save();render();return}let d=document.querySelector('#moveDate').value;if(!d||d<=date){alert('Tria una data posterior.');return}if(db[d+'|'+type]|| (baseSchedule(d)!=='Lliure'&&!confirm('Aquest dia ja té una sessió prevista. Vols afegir-hi aquesta sessió?')))return;let copy=JSON.parse(JSON.stringify(s));copy.date=d;copy.planned=true;copy.movedFrom=date;db[d+'|'+type]=copy;db[key()]={date,type,ex:[],cancelled:true,notes:'Ajornada a '+d};date=d;save();render()}
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const today=()=>{let d=new Date();return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};let db={};try{db=JSON.parse(localStorage.getItem('trainingLabV1')||'{}')}catch(e){}let date=today(),type=scheduled(date),page='today',activeKey='';const view=document.querySelector('#view');const key=()=>activeKey||date+'|'+type;function current(){return db[key()]??(db[key()]={date,type,energy:'',notes:'',duration:'',ex:prescription(type,date).map(p=>({name:p[0],target:p[2],rpe:p[3],scale:p[6],tempo:p[4],unit:p[5]||'kg',note:'',sets:Array.from({length:p[1]},()=>({w:'',r:'',e:'',done:false}))}))})}function save(){try{localStorage.setItem('trainingLabV1',JSON.stringify(db));document.querySelector('#status').textContent='Canvis desats al dispositiu';return true}catch(e){document.querySelector('#status').textContent='No s’ha pogut desar. Exporta les dades.';return false}}function meta(k,v){current()[k]=v;save()}function setv(i,j,k,v){current().ex[i].sets[j][k]=v;save();refreshCount()}function note(i,v){current().ex[i].note=v;save()}function show(p){page=p;document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===p);if(b.dataset.page===p)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(p==='today')render();if(p==='history')historyView();if(p==='progress')progress();if(p==='settings')settings();if(p==='import')importView();if(p==='plan')planView()}function choose(k,v){if(k==='date'){date=v;type=scheduled(date)}else type=v;render()}function previous(name,unit){return Object.values(db).filter(s=>s.date<date).sort((a,b)=>b.date.localeCompare(a.date)).flatMap(s=>s.ex.filter(e=>e.name===name&&e.unit===unit).map(e=>({date:s.date,sets:e.sets.filter(t=>t.done)}))).find(e=>e.sets.length)}function tally(){let a=current().ex.flatMap(e=>e.sets),n=a.filter(t=>t.done).length;return [n,a.length]}function refreshCount(){let [n,t]=tally();let c=document.querySelector('#sessionCount');if(c){c.textContent=n+' de '+t+' sèries';document.querySelector('#sessionBar').style.width=(t?n/t*100:0)+'%'}current().ex.forEach((e,i)=>{let x=document.querySelector('#count'+i);if(x)x.textContent=e.sets.filter(t=>t.done).length+'/'+e.sets.length})}function oldRender(){let s=current(),[n,t]=tally();view.innerHTML=`<section class="session-top"><small>${esc(phase(date)[0])}</small><h2>${esc(type)}</h2><div class="progress-track"><span id="sessionBar" style="width:${t?n/t*100:0}%"></span></div><small id="sessionCount">${n} de ${t} sèries</small></section><section><div class="row">${field('Energia (1–5)','energy',s,1,5)}</div></section><h2>Exercicis</h2>`+s.ex.map((e,i)=>{let prev=previous(e.name,e.unit);return `<article><details ${i===0?'open':''}><summary>${esc(e.name)}<span class="count" id="count${i}">${e.sets.filter(t=>t.done).length}/${e.sets.length}</span></summary><p class="muted">Objectiu: ${esc(e.target)} · ${esc(scale(e))} ${esc(e.rpe)} · Tempo ${esc(e.tempo)}</p>${scale(e)==='Qualitat'?qualityGuide():''}${prev?`<p class="muted prev">Anterior (${esc(prev.date)}): ${prev.sets.map(t=>esc(t.w)+' '+esc(e.unit)+' × '+esc(t.r)+' @ '+esc(t.e)).join(' / ')}</p>`:''}<div class="sets muted"><span>S.</span><span>${esc(e.unit)}</span><span>${type==='Running'?'Min':'Reps'}</span><span>${esc(scale(e))}</span><span>✓</span></div>${e.sets.map((t,j)=>`<div class="sets"><span>${j+1}</span>${['w','r','e'].map(k=>`<input aria-label="${k}" type="number" min="0" ${k==='e'?'max="10"':''} step="any" value="${esc(t[k])}" oninput="setv(${i},${j},'${k}',this.value)">`).join('')}<input aria-label="Completada" type="checkbox" ${t.done?'checked':''} onchange="setv(${i},${j},'done',this.checked)"></div>`).join('')}<div class="quick">${prev?`<button class="alt" onclick="reuse(${i})">Repetir càrregues anteriors</button>`:''}<button class="alt" onclick="addSet(${i})">+ Sèrie</button> <button class="alt" onclick="renameEx(${i})">Substituir</button></div><label>Comentaris<textarea oninput="note(${i},this.value)">${esc(e.note)}</textarea></label></details></article>`}).join('')+`<button class="alt" onclick="addEx()">+ Exercici</button><section><h2>Valoració final</h2><div class="row">${field('Durada (min)','duration',s,0,999)}</div>${field('Esforç global · Borg CR10','sessionRpe',s,0,10)}<label>Observacions (opcional)<textarea placeholder="Sensacions, molèsties, tècnica o qualsevol detall rellevant…" oninput="meta('notes',this.value)">${esc(s.notes)}</textarea></label><button class="primary" onclick="finish()">Finalitzar sessió</button></section>`}function field(label,k,s,min,max){return `<label>${label}<input type="number" min="${min}" max="${max}" step="any" value="${esc(s[k])}" oninput="meta('${k}',this.value)"></label>`}function reuse(i){let e=current().ex[i],p=previous(e.name,e.unit);if(!p)return;if(e.sets.some(t=>t.w!==''||t.r!==''||t.done)&&!confirm('Substituir els pesos i repeticions introduïts?'))return;e.sets.forEach((t,j)=>{if(p.sets[j]){t.w=p.sets[j].w;t.r=p.sets[j].r;t.e='';t.done=false}});save();render();document.querySelectorAll('article > details')[i].open=true}function addSet(i){current().ex[i].sets.push({w:'',r:'',e:'',done:false});save();render();document.querySelectorAll('article > details')[i].open=true}function addEx(){let n=prompt('Nom de l’exercici');if(!n?.trim())return;current().ex.push({name:n.trim(),target:'Lliure',rpe:'2–3',scale:'RIR',tempo:'2-0-2',unit:'kg',note:'',sets:[{w:'',r:'',e:'',done:false}]});save();render()}function renameEx(i){let e=current().ex[i],n=prompt('Exercici alternatiu',e.name);if(!n?.trim()||n===e.name)return;if(e.sets.some(t=>t.done||t.w||t.r)&&!confirm('Es reiniciaran les sèries d’aquest exercici. Continuar?'))return;e.name=n.trim();e.sets=e.sets.map(()=>({w:'',r:'',e:'',done:false}));save();render()}function finish(){let s=current();if(!s.ex.some(e=>e.sets.some(t=>t.done))&&!Number(s.duration)){alert('Registra almenys una sèrie completada o la durada.');return}if(sportTypes.includes(s.type)&&!(Number(s.duration)>0)){alert('Introdueix la durada de l’activitat.');return}if(sportTypes.includes(s.type)&&s.ex[0]){let t=s.ex[0].sets[0];t.done=true;t.e=s.sessionRpe??'';t.r=s.duration;}s.finished=true;save();show('today')}function oldHistoryView(){let all=Object.values(db).filter(s=>s.cancelled||s.finished||s.ex.some(e=>e.sets.some(t=>t.done||t.w||t.r))).sort((a,b)=>b.date.localeCompare(a.date));view.innerHTML='<h2>Historial</h2>'+ (all.length?all.map(s=>`<article><strong>${esc(s.date)} · ${esc(s.type)}${s.cancelled?" · Canviada":s.planned?" · Reprogramada":""}</strong><p>${s.ex.reduce((n,e)=>n+e.sets.filter(t=>t.done).length,0)} sèries · ${esc(s.duration||'—')} min</p><p>${esc(s.notes)}</p><button class="alt" data-key="${esc(s.date+'|'+s.type)}" onclick="openSession(this.dataset.key)">Obrir registre</button></article>`).join(''):'<section>Encara no hi ha sessions registrades.</section>')}function oldOpenSession(k){if(db[k]?.cancelled){alert(db[k].notes);return}[date,type]=k.split('|');show('today')}function oldProgress(){let names=[...new Set(Object.values(db).flatMap(s=>s.ex.filter(e=>e.unit==='kg'&&e.sets.some(t=>t.done&&t.w!=='')).map(e=>e.name)))];view.innerHTML='<h2>Evolució de càrrega</h2>'+ (names.length?`<section><label>Exercici<select id="exercise" onchange="plot()">${names.map(n=>`<option>${esc(n)}</option>`).join('')}</select></label><canvas id="chart" width="600" height="220"></canvas><div id="values"></div><p class="muted">Màxima càrrega de les sèries marcades com a completades. Compara també repeticions i RPE a l’historial.</p></section>`:'<section>Completa una sèrie amb pes per veure dades reals.</section>');if(names.length)plot()}function plot(){let n=document.querySelector('#exercise').value, points=Object.values(db).sort((a,b)=>a.date.localeCompare(b.date)).flatMap(s=>s.ex.filter(e=>e.name===n&&e.unit==='kg').map(e=>({d:s.date,w:Math.max(-1,...e.sets.filter(t=>t.done&&t.w!=='').map(t=>Number(t.w)))}))).filter(p=>p.w>=0);let c=document.querySelector('#chart'),x=c.getContext('2d');x.clearRect(0,0,600,220);let max=Math.max(1,...points.map(p=>p.w))*1.15;x.strokeStyle='#205b49';x.lineWidth=3;x.beginPath();points.forEach((p,i)=>{let a=45+i*510/Math.max(1,points.length-1),b=190-p.w/max*160;i?x.lineTo(a,b):x.moveTo(a,b)});x.stroke();points.forEach((p,i)=>{let a=45+i*510/Math.max(1,points.length-1),b=190-p.w/max*160;x.beginPath();x.arc(a,b,5,0,7);x.fillStyle='#205b49';x.fill();x.fillText(p.w+' kg',a-12,b-12)});document.querySelector('#values').textContent=points.map(p=>p.d+': '+p.w+' kg').join(' · ')}function settings(){view.innerHTML='<h2>Dades i còpia de seguretat</h2><section><p>Les dades es desen localment. Exporta-les abans de canviar de dispositiu o esborrar dades del navegador.</p><button onclick="exportData()">Exportar JSON</button><label>Importar còpia (combina sense sobreescriure)<input type="file" accept=".json,application/json" onchange="importData(this)"></label></section><section><h2>Guia de càrrega</h2><p>Si completes el rang superior amb RIR igual o superior a l’objectiu i bona tolerància, considera un increment petit. Si el dolor o la fatiga augmenten, mantén o redueix la càrrega.</p><p>Sense gimnàs: goma, motxilla, rem australià i flexions elevades. Amb calor: ombra, hores fresques o piscina.</p></section>'}function exportData(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.download='training-lab-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}async function importData(el){try{let o=JSON.parse(await el.files[0].text());if(!o||Array.isArray(o)||typeof o!=='object'||!Object.values(o).every(s=>s&&typeof s.date==='string'&&Object.hasOwn(plans,s.type)&&Array.isArray(s.ex)&&s.ex.every(e=>typeof e.name==='string'&&Array.isArray(e.sets)&&e.sets.every(t=>t&&typeof t==='object'))))throw Error();if(confirm('Substituir les dades actuals?')){db=o;save();show('history')}}catch(e){alert('Fitxer no vàlid')}}
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const today=()=>{let d=new Date();return new Date(d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};let db={};try{db=JSON.parse(localStorage.getItem('trainingLabV1')||'{}')}catch(e){}let date=today(),type=scheduled(date),page='today',activeKey='';const view=document.querySelector('#view');const key=()=>activeKey||date+'|'+type;function current(){return db[key()]??(db[key()]={date,type,energy:'',notes:'',duration:'',ex:prescription(type,date).map(p=>({name:p[0],target:p[2],rpe:p[3],scale:p[6],tempo:p[4],unit:p[5]||'kg',note:'',sets:Array.from({length:p[1]},()=>({w:'',r:'',e:'',done:false}))}))})}function save(){try{localStorage.setItem('trainingLabV1',JSON.stringify(db));document.querySelector('#status').textContent='Canvis desats al dispositiu';return true}catch(e){document.querySelector('#status').textContent='No s’ha pogut desar. Exporta les dades.';return false}}function meta(k,v){current()[k]=v;save()}function setv(i,j,k,v){current().ex[i].sets[j][k]=v;save();refreshCount()}function note(i,v){current().ex[i].note=v;save()}function show(p){page=p;document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===p);if(b.dataset.page===p)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(p==='today')render();if(p==='history')historyView();if(p==='progress')progress();if(p==='settings')settings();if(p==='import')importView();if(p==='plan')planView()}function choose(k,v){if(k==='date'){date=v;type=scheduled(date)}else type=v;render()}function previous(name,unit){return Object.values(db).filter(s=>s.date<date).sort((a,b)=>b.date.localeCompare(a.date)).flatMap(s=>s.ex.filter(e=>e.name===name&&e.unit===unit).map(e=>({date:s.date,sets:e.sets.filter(t=>t.done)}))).find(e=>e.sets.length)}function tally(){let a=current().ex.flatMap(e=>e.sets),n=a.filter(t=>t.done).length;return [n,a.length]}function refreshCount(){let [n,t]=tally();let c=document.querySelector('#sessionCount');if(c){c.textContent=n+' de '+t+' sèries';document.querySelector('#sessionBar').style.width=(t?n/t*100:0)+'%'}current().ex.forEach((e,i)=>{let x=document.querySelector('#count'+i);if(x)x.textContent=e.sets.filter(t=>t.done).length+'/'+e.sets.length})}function oldRender(){let s=current(),[n,t]=tally();view.innerHTML=`<section class="session-top"><small>${esc(phase(date)[0])}</small><h2>${esc(type)}</h2><div class="progress-track"><span id="sessionBar" style="width:${t?n/t*100:0}%"></span></div><small id="sessionCount">${n} de ${t} sèries</small></section><section><div class="row">${field('Energia (1–5)','energy',s,1,5)}</div></section><h2>Exercicis</h2>`+s.ex.map((e,i)=>{let prev=previous(e.name,e.unit);return `<article><details ${i===0?'open':''}><summary>${esc(e.name)}<span class="count" id="count${i}">${e.sets.filter(t=>t.done).length}/${e.sets.length}</span></summary><p class="muted">Objectiu: ${esc(e.target)} · ${esc(scale(e))} ${esc(e.rpe)} · Tempo ${esc(e.tempo)}</p>${scale(e)==='Qualitat'?qualityGuide():''}${prev?`<p class="muted prev">Anterior (${esc(prev.date)}): ${prev.sets.map(t=>esc(t.w)+' '+esc(e.unit)+' × '+esc(t.r)+' @ '+esc(t.e)).join(' / ')}</p>`:''}<div class="sets muted"><span>S.</span><span>${esc(e.unit)}</span><span>${type==='Running'?'Min':'Reps'}</span><span>${esc(scale(e))}</span><span>✓</span></div>${e.sets.map((t,j)=>`<div class="sets"><span>${j+1}</span>${['w','r','e'].map(k=>`<input aria-label="${k}" type="number" min="0" ${k==='e'?'max="10"':''} step="any" value="${esc(t[k])}" oninput="setv(${i},${j},'${k}',this.value)">`).join('')}<input aria-label="Completada" type="checkbox" ${t.done?'checked':''} onchange="setv(${i},${j},'done',this.checked)"></div>`).join('')}<div class="quick">${prev?`<button class="alt" onclick="reuse(${i})">Repetir càrregues anteriors</button>`:''}<button class="alt" onclick="addSet(${i})">+ Sèrie</button> <button class="alt" onclick="renameEx(${i})">Substituir</button></div><label>Comentaris<textarea oninput="note(${i},this.value)">${esc(e.note)}</textarea></label></details></article>`}).join('')+`<button class="alt" onclick="addEx()">+ Exercici</button><section><h2>Valoració final</h2><div class="row">${field('Durada (min)','duration',s,0,999)}</div>${field('Esforç global · Borg CR10','sessionRpe',s,0,10)}<label>Observacions (opcional)<textarea placeholder="Sensacions, molèsties, tècnica o qualsevol detall rellevant…" oninput="meta('notes',this.value)">${esc(s.notes)}</textarea></label><button class="primary" onclick="finish()">Finalitzar sessió</button></section>`}function field(label,k,s,min,max){return `<label>${label}<input type="number" min="${min}" max="${max}" step="any" value="${esc(s[k])}" oninput="meta('${k}',this.value)"></label>`}function reuse(i){let e=current().ex[i],p=previous(e.name,e.unit);if(!p)return;if(e.sets.some(t=>t.w!==''||t.r!==''||t.done)&&!confirm('Substituir els pesos i repeticions introduïts?'))return;e.sets.forEach((t,j)=>{if(p.sets[j]){t.w=p.sets[j].w;t.r=p.sets[j].r;t.e='';t.done=false}});save();render();(document.querySelector(`[data-ex-index="${i}"] > details`) || document.querySelectorAll('article > details')[i]).open=true}function addSet(i){current().ex[i].sets.push({w:'',r:'',e:'',done:false});save();render();(document.querySelector(`[data-ex-index="${i}"] > details`) || document.querySelectorAll('article > details')[i]).open=true}function addEx(){let n=prompt('Nom de l’exercici');if(!n?.trim())return;current().ex.push({name:n.trim(),target:'Lliure',rpe:'2–3',scale:'RIR',tempo:'2-0-2',unit:'kg',note:'',sets:[{w:'',r:'',e:'',done:false}]});save();render()}function renameEx(i){let e=current().ex[i],n=prompt('Exercici alternatiu',e.name);if(!n?.trim()||n===e.name)return;if(e.sets.some(t=>t.done||t.w||t.r)&&!confirm('Es reiniciaran les sèries d’aquest exercici. Continuar?'))return;e.name=n.trim();e.sets=e.sets.map(()=>({w:'',r:'',e:'',done:false}));save();render()}function finish(){let s=current();if(!s.ex.some(e=>e.sets.some(t=>t.done))&&!Number(s.duration)){alert('Registra almenys una sèrie completada o la durada.');return}if(sportTypes.includes(s.type)&&!(Number(s.duration)>0)){alert('Introdueix la durada de l’activitat.');return}if(sportTypes.includes(s.type)&&s.ex[0]){let t=s.ex[0].sets[0];t.done=true;t.e=s.sessionRpe??'';t.r=s.duration;}s.finished=true;save();show('today')}function oldHistoryView(){let all=Object.values(db).filter(s=>s.cancelled||s.finished||s.ex.some(e=>e.sets.some(t=>t.done||t.w||t.r))).sort((a,b)=>b.date.localeCompare(a.date));view.innerHTML='<h2>Historial</h2>'+ (all.length?all.map(s=>`<article><strong>${esc(s.date)} · ${esc(s.type)}${s.cancelled?" · Canviada":s.planned?" · Reprogramada":""}</strong><p>${s.ex.reduce((n,e)=>n+e.sets.filter(t=>t.done).length,0)} sèries · ${esc(s.duration||'—')} min</p><p>${esc(s.notes)}</p><button class="alt" data-key="${esc(s.date+'|'+s.type)}" onclick="openSession(this.dataset.key)">Obrir registre</button></article>`).join(''):'<section>Encara no hi ha sessions registrades.</section>')}function oldOpenSession(k){if(db[k]?.cancelled){alert(db[k].notes);return}[date,type]=k.split('|');show('today')}function oldProgress(){let names=[...new Set(Object.values(db).flatMap(s=>s.ex.filter(e=>e.unit==='kg'&&e.sets.some(t=>t.done&&t.w!=='')).map(e=>e.name)))];view.innerHTML='<h2>Evolució de càrrega</h2>'+ (names.length?`<section><label>Exercici<select id="exercise" onchange="plot()">${names.map(n=>`<option>${esc(n)}</option>`).join('')}</select></label><canvas id="chart" width="600" height="220"></canvas><div id="values"></div><p class="muted">Màxima càrrega de les sèries marcades com a completades. Compara també repeticions i RPE a l’historial.</p></section>`:'<section>Completa una sèrie amb pes per veure dades reals.</section>');if(names.length)plot()}function plot(){let n=document.querySelector('#exercise').value, points=Object.values(db).sort((a,b)=>a.date.localeCompare(b.date)).flatMap(s=>s.ex.filter(e=>e.name===n&&e.unit==='kg').map(e=>({d:s.date,w:Math.max(-1,...e.sets.filter(t=>t.done&&t.w!=='').map(t=>Number(t.w)))}))).filter(p=>p.w>=0);let c=document.querySelector('#chart'),x=c.getContext('2d');x.clearRect(0,0,600,220);let max=Math.max(1,...points.map(p=>p.w))*1.15;x.strokeStyle='#205b49';x.lineWidth=3;x.beginPath();points.forEach((p,i)=>{let a=45+i*510/Math.max(1,points.length-1),b=190-p.w/max*160;i?x.lineTo(a,b):x.moveTo(a,b)});x.stroke();points.forEach((p,i)=>{let a=45+i*510/Math.max(1,points.length-1),b=190-p.w/max*160;x.beginPath();x.arc(a,b,5,0,7);x.fillStyle='#205b49';x.fill();x.fillText(p.w+' kg',a-12,b-12)});document.querySelector('#values').textContent=points.map(p=>p.d+': '+p.w+' kg').join(' · ')}function settings(){view.innerHTML='<h2>Dades i còpia de seguretat</h2><section><p>Les dades es desen localment. Exporta-les abans de canviar de dispositiu o esborrar dades del navegador.</p><button onclick="exportData()">Exportar JSON</button><label>Importar còpia (combina sense sobreescriure)<input type="file" accept=".json,application/json" onchange="importData(this)"></label></section><section><h2>Guia de càrrega</h2><p>Si completes el rang superior amb RIR igual o superior a l’objectiu i bona tolerància, considera un increment petit. Si el dolor o la fatiga augmenten, mantén o redueix la càrrega.</p><p>Sense gimnàs: goma, motxilla, rem australià i flexions elevades. Amb calor: ombra, hores fresques o piscina.</p></section>'}function exportData(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.download='training-lab-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}async function importData(el){try{let o=JSON.parse(await el.files[0].text());if(!o||Array.isArray(o)||typeof o!=='object'||!Object.values(o).every(s=>s&&typeof s.date==='string'&&Object.hasOwn(plans,s.type)&&Array.isArray(s.ex)&&s.ex.every(e=>typeof e.name==='string'&&Array.isArray(e.sets)&&e.sets.every(t=>t&&typeof t==='object'))))throw Error();if(confirm('Substituir les dades actuals?')){db=o;save();show('history')}}catch(e){alert('Fitxer no vàlid')}}
 let importSource='Captura', imageURL='';
 function importView(){view.innerHTML=`<h2>Importar activitat</h2><section><label>Origen<select id="origin"><option>Strava</option><option>Nike Run Club</option><option>GPX</option><option>Altres</option></select></label><label>Captura de pantalla<input type="file" accept="image/*" onchange="readShot(this)"></label><img id="shot" style="max-width:100%;max-height:300px;display:none" alt="Captura seleccionada"><p id="importStatus" class="muted">Pots llegir una captura amb OCR (requereix internet) o completar les dades manualment.</p><label>Fitxer GPX<input type="file" accept=".gpx,application/gpx+xml" onchange="readGPX(this)"></label></section><section><h2>Revisa les dades</h2><label>Data<input id="idate" type="date" value="${today()}"></label><label>Distància (km)<input id="ikm" type="number" min="0" step="0.01"></label><label>Durada (hh:mm:ss o mm:ss)<input id="itime" placeholder="00:35:20"></label><label>Ritme (min/km)<input id="ipace" placeholder="5:30"></label><label>Freqüència cardíaca mitjana (ppm)<input id="ihr" type="number" min="1"></label><label>Desnivell positiu (m)<input id="ielev" type="number" min="0"></label><label>Borg CR10 (opcional)<input id="iborg" type="number" min="0" max="10" step="0.5"></label><label>Observacions (opcional)<textarea id="inotes" placeholder="Sensacions o qualsevol detall rellevant…"></textarea></label><details><summary>Text reconegut (editable)</summary><textarea id="ocrtext" rows="6"></textarea><button class="alt" onclick="parseShot()">Extreure dades del text</button></details><button class="primary" onclick="storeRun()">Desar cursa a l’historial</button></section>`}
 const el=id=>document.getElementById(id);const put=(id,v)=>{if(v!==undefined&&v!==null&&v!=='')el(id).value=v};
@@ -84,105 +151,222 @@ function validateSessions(o){return o&&typeof o==='object'&&!Array.isArray(o)&&O
 async function mergeBackup(input){try{let o=JSON.parse(await input.files[0].text()),sessions=o.format==='training-lab-9'?o.sessions:o;if(!validateSessions(sessions))throw Error();let added=0,conflicts=0;for(let [k,s] of Object.entries(sessions)){if(!Object.hasOwn(db,k)){db[k]=s;added++}else if(JSON.stringify(db[k])!==JSON.stringify(s)){conflicts++}}for(let [k,r] of Object.entries(o.format==='training-lab-9'?o.recovery||{}:{})){if(!/^\d{4}-\d{2}-\d{2}$/.test(k)||!r||typeof r!=='object')continue;if(!Object.hasOwn(recovery,k))recovery[k]=r;else if(JSON.stringify(recovery[k])!==JSON.stringify(r))conflicts++}for(let [k,t] of Object.entries(o.format==='training-lab-9'?o.travel||{}:{})){if(!/^\d{4}-\d{2}-\d{2}$/.test(k)||!Object.hasOwn(plans,t))continue;if(!Object.hasOwn(travel,k))travel[k]=t;else if(travel[k]!==t)conflicts++}save();persistExtra();alert(`${added} sessions afegides. ${conflicts} conflictes conservats al dispositiu; no s’han sobreescrit.`);show('settings')}catch{alert('Còpia no vàlida')}}
 importData=mergeBackup;
 
-(function quickControls94(){
-  const controls=`
-    <div class="manual-top"><strong data-manual-target></strong>
-      <button class="alt manual-copy" type="button" data-manual="copy">Mateix pes i reps</button>
-    </div>
-    <div class="manual-steps">
-      <div role="group" aria-label="Ajustar el pes"><span>Pes</span><button class="alt" type="button" data-manual="w-" aria-label="Restar 2,5 quilos">−2,5</button><button class="alt" type="button" data-manual="w+" aria-label="Afegir 2,5 quilos">+2,5</button></div>
-      <div role="group" aria-label="Ajustar les repeticions"><span>Reps</span><button class="alt" type="button" data-manual="r-" aria-label="Restar una repetició">−1</button><button class="alt" type="button" data-manual="r+" aria-label="Afegir una repetició">+1</button></div>
-    </div>
-    <div role="group" aria-label="Tria el RIR" class="manual-rir"><span>RIR</span>${Array.from({length:6},(_,i)=>`<button class="alt" type="button" data-manual="e${i}" aria-label="RIR ${i}" aria-pressed="false">${i}</button>`).join('')}</div>
-    <p class="muted manual-status" data-manual-status role="status" aria-live="polite"></p>`;
-  const formCards=()=>view.querySelectorAll('article > details');
-  const setRows=card=>Array.from(card.querySelectorAll('.sets')).filter(row=>row.querySelector('input[type="checkbox"]'));
-  const eligible=e=>e?.unit==='kg'&&scale(e)==='RIR';
-  const weightOK=t=>valid(t.w)&&Number(t.w)>=0;
-  const repsOK=t=>valid(t.r)&&Number.isInteger(Number(t.r))&&Number(t.r)>0;
-  const valuesOK=t=>t.done&&weightOK(t)&&repsOK(t);
-  function previousSet(s,e,j){
-    const currentSet=e.sets.slice(0,j).findLast(valuesOK);
-    if(currentSet)return currentSet;
-    const all=Object.entries(db),slot=all.findIndex(([,candidate])=>candidate===s);
-    const prior=all.filter(([,candidate],pos)=>!candidate.cancelled&&candidate!==s&&
-      (candidate.date<s.date||(candidate.date===s.date&&candidate.finished&&pos<slot)))
-      .reverse().sort((a,b)=>b[1].date.localeCompare(a[1].date));
-    for(const [,candidate] of prior){
-      const match=candidate.ex.findLast(x=>x.name===e.name&&x.unit===e.unit&&x.sets.some(valuesOK));
-      if(match)return match.sets.findLast(valuesOK);
+(function focusedToday(){
+  const state={key:null,active:-1,agenda:false,more:false};
+  const matches=(a,b)=>a.name===b.name&&a.unit===b.unit&&scale(a)===scale(b);
+  const wOK=t=>valid(t.w)&&+t.w>=0;
+  const rOK=t=>valid(t.r)&&Number.isInteger(+t.r)&&+t.r>0;
+  const showValue=v=>valid(v)?String(v).replace('.',','):'—';
+  const series=(s,e)=>{const entries=Object.entries(db), at=entries.findIndex(([,x])=>x===s);return entries.filter(([k,x],n)=>!x.cancelled&&x!==s&&(x.date<s.date||(x.date===s.date&&x.finished&&n<at))).reverse().sort((a,b)=>b[1].date.localeCompare(a[1].date))
+    .flatMap(([k,x])=>x.ex.filter(y=>matches(e,y)&&y.sets.some(t=>t.done)).map(y=>({date:x.date,sets:y.sets,type:x.type})));};
+  const priorCopy=(s,e,j)=>{
+    const usable=t=>t?.done&&wOK(t)&&rOK(t);
+    const own=e.sets.slice(0,j).findLast(usable);
+    if(own)return {t:own,label:'Sèrie anterior d’avui'};
+    for(const x of series(s,e)){
+      if(usable(x.sets[j]))return {t:x.sets[j],label:'Última sèrie '+(j+1)};
+      const n=x.sets.findLastIndex(usable);
+      if(n>=0)return {t:x.sets[n],label:'Sèrie '+(n+1)+' de l’última sessió'};
     }
     return null;
+  };
+  const pending=(s,i)=>!s.finished&&s.ex[i]?.sets.some(t=>!t.done);
+  const next=s=>s.ex.findIndex((_,i)=>pending(s,i));
+  const status=(panel,txt)=>panel.querySelector('[data-focus-status]').textContent=txt;
+  const labels=e=>[e.unit==='kg'?'Pes (kg)':e.unit,'Reps',scale(e)];
+  const decimal=v=>valid(v)?showValue(v):'';
+  const valueOf=v=>v.trim().replace(',','.');
+  function field95(e,t,k,label){
+    const step=k==='w'&&e.unit==='kg'?2.5:k==='r'||k==='e'?1:null;
+    const adjust=k==='w'?'2,5 quilos':k==='r'?'1 repetició':'1 punt de '+scale(e);
+    const btn=sign=>step?'<button type="button" class="alt focus-step" data-adjust="'+k+sign+'" aria-label="'+(sign==='+'?'Afegir ':'Restar ')+esc(adjust)+'"><span aria-hidden="true">'+(sign==='+'?'+':'−')+'</span></button>':'';
+    return '<div class="focus-field"><input id="focus-'+k+'" aria-label="'+esc(label)+'" data-focus-field="'+k+'" type="text" inputmode="'+(k==='r'?'numeric':'decimal')+'" maxlength="12" placeholder="—" value="'+esc(decimal(t[k]))+'">'+
+      '<label for="focus-'+k+'">'+esc(k==='w'?e.unit:k==='r'?'reps':scale(e))+'</label><div class="focus-stepper">'+btn('-')+btn('+')+'</div></div>';
   }
-  function sync(i){
-    const card=formCards()[i];
-    if(!card)return;
-    const s=current(),e=s.ex[i],rows=setRows(card);
-    const j=!s.finished&&e?e.sets.findIndex(t=>!t.done):-1;
-    rows.forEach((row,k)=>{
-      row.classList.toggle('next-manual-set',k===j);
-      const flag=row.querySelector('.manual-next-label');
-      if(k===j&&!flag)row.insertAdjacentHTML('beforeend','<small class="manual-next-label">Pròxima sèrie</small>');
-      if(k!==j)flag?.remove();
+  function focusMarkup(s,e,j){
+    const t=e.sets[j];
+    return '<div class="focus-panel"><div class="focus-tiles"><div class="focus-kicker">SÈRIE '+(j+1)+' DE '+e.sets.length+'</div>'+
+      '<div class="focus-fields">'+['w','r','e'].map((k,n)=>field95(e,t,k,labels(e)[n])).join('')+'</div></div>'+
+      '<div class="focus-links"><button class="alt focus-copy" type="button" data-focus-copy></button><button class="alt focus-options" type="button" aria-expanded="false" aria-label="Opcions de l’exercici" data-focus-options>Opcions</button></div>'+
+      '<button class="primary focus-done" type="button" data-focus-done><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>Fet</button><p data-focus-status role="status" aria-live="polite"></p></div>';
+  }
+  function syncSteps(panel,t){
+    panel.querySelectorAll('[data-adjust]').forEach(b=>{
+      const [k,d]=b.dataset.adjust; b.disabled=d==='-'?(k==='w'?!wOK(t)||+t.w<=0:k==='r'?!rOK(t)||+t.r<=1:!valid(t.e)||+t.e<=0):k==='e'&&valid(t.e)&&+t.e>=10;
     });
-    let panel=card.querySelector('.manual-panel');
-    if(j<0||!eligible(e)){panel?.remove();return;}
-    if(!panel){
-      panel=document.createElement('div');
-      panel.className='manual-panel';
-      panel.innerHTML=controls;
-      card.querySelector('.sets').insertAdjacentElement('beforebegin',panel);
-      for(const button of panel.querySelectorAll('[data-manual]'))button.addEventListener('click',()=>apply(i,panel,button.dataset.manual));
-    }
-    const t=e.sets[j],last=previousSet(s,e,j);
-    if(panel.dataset.next!==String(j))panel.querySelector('[data-manual-status]').textContent='';
-    panel.dataset.next=String(j);
-    panel.querySelector('[data-manual-target]').textContent='Sèrie '+(j+1)+' de '+e.sets.length;
-    const copy=panel.querySelector('[data-manual="copy"]');
-    copy.disabled=!last;
-    copy.textContent=last?'Mateix pes i reps · '+String(last.w).replace('.',',')+' kg × '+last.r:'Mateix pes i reps';
-    panel.querySelector('[data-manual="w-"]').disabled=!weightOK(t)||Number(t.w)<=0;
-    panel.querySelector('[data-manual="r-"]').disabled=!repsOK(t)||Number(t.r)<=1;
-    for(let n=0;n<=5;n++)panel.querySelector('[data-manual="e'+n+'"]').setAttribute('aria-pressed',String(valid(t.e)&&Number(t.e)===n));
   }
-  function apply(i,panel,action){
-    if(!panel.isConnected||page!=='today')return;
-    const s=current(),e=s.ex[i];
-    if(!eligible(e)||s.finished)return;
-    const j=e.sets.findIndex(t=>!t.done);
-    if(j<0||j!==Number(panel.dataset.next))return;
-    const t=e.sets[j],before={...t},status=panel.querySelector('[data-manual-status]');
-    if(action==='copy'){
-      const last=previousSet(s,e,j);
-      if(!last)return;
-      t.w=String(last.w);t.r=String(last.r);
-    }else if(action==='w+'||action==='w-'){
-      const w=weightOK(t)?Number(t.w):0;
-      t.w=String(Math.max(0,Math.round((w+(action==='w+'?2.5:-2.5))*1000)/1000));
-    }else if(action==='r+'||action==='r-'){
-      t.r=String(Math.max(1,(repsOK(t)?Number(t.r):0)+(action==='r+'?1:-1)));
-    }else if(/^e[0-5]$/.test(action)){
-      t.e=action.slice(1);
-    }else return;
-    if(!save()){
-      Object.assign(t,before);
-      status.textContent='No s’ha pogut desar el canvi.';
+  function arrange(cards,agenda,more){
+    const ordered=cards.map(({card})=>card);
+    if(state.active>=0)ordered.unshift(...ordered.splice(state.active,1));
+    ordered.slice(0,3).forEach(card=>agenda.before(card));
+    ordered.slice(3).forEach(card=>more.append(card));
+    more.hidden=ordered.length<=3;
+    more.querySelector('summary').textContent='Més exercicis ('+Math.max(0,ordered.length-3)+')';
+  }
+  function history(s,e,i){
+    const rows=series(s,e).slice(0,12);
+    page='exerciseHistory';
+    view.innerHTML='<button class="alt" type="button" data-focus-back>Tornar a Avui</button><section><small>HISTORIAL D’EXERCICI</small><h2>'+esc(e.name)+'</h2>'+
+      (rows.length?rows.map(x=>'<div class="focus-history-entry"><strong>'+esc(x.date.split('-').reverse().join('/'))+' · '+esc(x.type)+'</strong><ul>'+
+        x.sets.map((t,j)=>t.done?'<li>Sèrie '+(j+1)+': '+esc(showValue(t.w))+' '+esc(e.unit)+' × '+esc(showValue(t.r))+' · '+esc(scale(e))+' '+esc(showValue(t.e))+'</li>':'').join('')+'</ul></div>').join(''):'<p>Encara no hi ha sèries anteriors comparables.</p>')+'</section>';
+    view.querySelector('[data-focus-back]').addEventListener('click',()=>{state.active=i;show('today');view.querySelector('[data-ex-history="'+i+'"]')?.focus()});
+    view.querySelector('[data-focus-back]').focus(); window.scrollTo?.(0,0);
+  }
+  function renderFocus(cards,s){
+    view.querySelector('.focus-panel')?.remove();
+    view.querySelectorAll('.focus-exercise.active-exercise').forEach(n=>n.classList.remove('active-exercise'));
+    const i=state.active,e=s.ex[i];
+    if(!pending(s,i))return;
+    const j=e.sets.findIndex(t=>!t.done),t=e.sets[j],{card,details,table}=cards[i];
+    card.classList.add('active-exercise');
+    table.insertAdjacentHTML('beforebegin',focusMarkup(s,e,j));
+    const panel=card.querySelector('.focus-panel');
+    const get=k=>panel.querySelector('[data-focus-field="'+k+'"]');
+    const copy=panel.querySelector('[data-focus-copy]'), previous=priorCopy(s,e,j);
+    if(previous){const last=showValue(previous.t.w)+' kg × '+previous.t.r;copy.textContent='Anterior: '+last;copy.setAttribute('aria-label','Copia pes i repeticions: '+last+' ('+previous.label+')');copy.title=previous.label;}
+    copy.hidden=e.unit!=='kg'||!previous;
+    const opts=panel.querySelector('[data-focus-options]');
+    opts.setAttribute('aria-controls',table.id);
+    opts.setAttribute('aria-expanded',String(table.open));
+    opts.addEventListener('click',()=>{table.open=!table.open;opts.setAttribute('aria-expanded',String(table.open));});
+    function change(values,edited){
+      const before={...t};
+      Object.assign(t,values);
+      if(!save()){Object.assign(t,before);if(edited)edited.value=decimal(t[edited.dataset.focusField]);status(panel,'No s’ha pogut desar el canvi.');return false;}
+      for(const k of Object.keys(values)){
+        if(get(k)!==edited)get(k).value=decimal(t[k]);
+        const old=table.querySelectorAll('.sets')[j+1]?.querySelectorAll('input')[['w','r','e'].indexOf(k)];
+        if(old)old.value=t[k];
+      }
+      const replace=view.querySelector('[data-agenda-replace]');
+      if(replace){replace.disabled=hasData(s);view.querySelector('[data-agenda-move]').disabled=hasData(s)}
+      syncSteps(panel,t);
+      return true;
+    }
+    panel.querySelectorAll('[data-focus-field]').forEach(input=>{
+      input.addEventListener('input',()=>{
+        const k=input.dataset.focusField,n=valueOf(input.value);
+        const ok=n===''||(/^\d+(?:\.\d*)?$/.test(n)&&(k!=='r'||Number.isInteger(+n))&&(k!=='e'||+n<=10));
+        input.setAttribute('aria-invalid',String(!ok));
+        if(!ok){status(panel,'Revisa el valor de '+input.getAttribute('aria-label')+'.');return;}
+        if(change({[k]:n.endsWith('.')?n.slice(0,-1):n},input))status(panel,'');
+      });
+      input.addEventListener('blur',()=>{if(input.getAttribute('aria-invalid')!=='true')input.value=decimal(t[input.dataset.focusField]);});
+    });
+    panel.querySelectorAll('[data-adjust]').forEach(b=>b.addEventListener('click',()=>{
+      const [k,d]=b.dataset.adjust, v=valid(t[k])?+t[k]:0, amount=k==='w'?2.5:1;
+      const adjusted=Math.max(k==='r'?1:0,Math.min(k==='e'?10:Infinity,Math.round((v+(d==='+'?1:-1)*amount)*1000)/1000));
+      if(change({[k]:String(adjusted)})){get(k).setAttribute('aria-invalid','false');status(panel,k==='w'?'Pes: '+showValue(t.w)+' kg.':k==='r'?'Repeticions: '+showValue(t.r)+'.':scale(e)+': '+showValue(t.e)+'.');}
+    }));
+    copy.addEventListener('click',()=>{if(previous&&change({w:String(previous.t.w),r:String(previous.t.r)})){get('w').setAttribute('aria-invalid','false');get('r').setAttribute('aria-invalid','false');status(panel,'Pes i repeticions copiats.');}});
+    panel.querySelector('[data-focus-done]').addEventListener('click',()=>{
+      const invalid=panel.querySelector('[aria-invalid=true]');
+      if(invalid){status(panel,'Revisa el valor de '+invalid.getAttribute('aria-label')+'.');invalid.focus();return;}
+      if(!rOK(t)){status(panel,'Introdueix almenys una repetició.');get('r').focus();return;}
+      if(t.w!==''&&!wOK(t)){status(panel,'Revisa el valor de '+labels(e)[0]+'.');get('w').focus();return;}
+      if(t.e!==''&&(!valid(t.e)||+t.e<0||+t.e>10)){status(panel,'L’esforç o la qualitat ha de ser entre 0 i 10.');get('e').focus();return;}
+      t.done=true;if(!save()){t.done=false;status(panel,'No s’ha pogut desar la sèrie.');return;}
+      const target=pending(s,i)?i:next(s);
+      state.active=target;render();
+      const message=view.querySelector('[data-today-message]');
+      message.textContent='Sèrie '+(j+1)+' de '+e.name+' desada.'+(target===-1?' Ja pots finalitzar la sessió.':'');
+      const focusTo=target===-1?view.querySelector('.focus-finish summary'):view.querySelector('.active-exercise > details > summary');
+      focusTo?.focus({preventScroll:true}); focusTo?.scrollIntoView?.({block:'nearest'});
+    });
+    syncSteps(panel,t);
+  }
+  const icons={
+    plan:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M7 3v4m10-4v4M3 10h18"/>',
+    today:'<path d="M8 12h8M3 10v4m18-4v4"/><rect x="5" y="7" width="3" height="10" rx="1"/><rect x="16" y="7" width="3" height="10" rx="1"/>',
+    history:'<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
+    progress:'<path d="M3 21v-3m4 3v-7m4 7V8m5 13v-8m5 8V4"/>'
+  };
+  Object.entries(icons).forEach(([p,svg])=>document.querySelector('nav [data-page="'+p+'"] svg').innerHTML=svg);
+  const original=render;
+  render=function(){
+    original();
+    if(page!=='today')return;
+    const s=current(), kind=type!=='Lliure'&&!sportTypes.includes(type);
+    if(state.key!==key()){state.key=key();state.active=next(s);state.agenda=false;state.more=false;}
+    if(!pending(s,state.active))state.active=next(s);
+    const coach=view.querySelector('.coach'), liveStart=view.querySelector('.live-start'), first=view.querySelector(':scope > .hero'), top=view.querySelector(':scope > .session-top');
+    if(!first)return;
+    const agenda=document.createElement('details');agenda.className='focus-agenda';agenda.open=Boolean(state.agenda||picker);
+    agenda.innerHTML='<summary>Calendari i recuperació</summary>';
+    for(let n=first;n&&n!==top;){
+      const after=n.nextElementSibling;
+      if(!top&&!after)break;
+      agenda.append(n);n=after;
+    }
+    if(coach)agenda.append(coach);
+    if(liveStart)agenda.append(liveStart);
+    agenda.insertAdjacentHTML('beforeend',`<div class="focus-utilities"><button class="alt" onclick="show('settings')">Dades i còpia</button><button class="alt" onclick="show('import')">Importar activitat</button></div>`);
+    const buttons=agenda.querySelectorAll('.actiongrid button');
+    if(buttons[1]){buttons[1].setAttribute('data-agenda-replace','');buttons[2].setAttribute('data-agenda-move','');buttons[1].disabled=hasData(s);buttons[2].disabled=hasData(s)||type==='Lliure';}
+    if(type==='Lliure'){view.prepend(agenda);agenda.open=true;return;}
+    agenda.addEventListener('toggle',()=>{if(agenda.isConnected)state.agenda=agenda.open});
+    view.append(agenda);
+    if(!kind)return;
+    const energy=top.nextElementSibling, heading=energy.nextElementSibling, final=agenda.previousElementSibling;
+    const addExercise=final?.previousElementSibling;
+    heading?.remove();
+    top.classList.add('focus-session');
+    const day=new Date(date+'T12:00:00').toLocaleDateString('ca-ES',{weekday:'long',day:'numeric',month:'long'});
+    top.querySelector('small').textContent=day;
+    const count=top.querySelector('#sessionCount');
+    count.after(top.querySelector('.progress-track'));
+    top.insertAdjacentHTML('afterend','<p class="focus-announcement" data-today-message role="status" aria-live="polite"></p>');
+    const more=document.createElement('details');more.className='focus-more';more.open=state.more;more.addEventListener('toggle',()=>{if(more.isConnected)state.more=more.open});more.innerHTML='<summary>Més exercicis</summary>';
+    const cards=Array.from(view.querySelectorAll(':scope > article')).map((card,i)=>{
+      card.classList.add('focus-exercise');card.dataset.exIndex=String(i);
+      const details=card.querySelector('details'), e=s.ex[i], summary=details.querySelector('summary');
+      details.open=i===state.active;
+      summary.id='focus-ex-'+i;
+      const table=document.createElement('details');table.className='focus-all';table.id='focus-all-'+i;
+      table.innerHTML='<summary>Totes les sèries i opcions</summary>';
+      const hint=details.querySelector(':scope > p.muted');
+      if(hint){hint.textContent='Objectiu: '+e.sets.length+' × '+e.target+' · '+scale(e)+' '+e.rpe;hint.title='Tempo '+e.tempo;hint.classList.add('focus-goal');}
+      for(let n=(hint||summary).nextElementSibling;n;){const after=n.nextElementSibling;table.append(n);n=after}
+      details.insertAdjacentHTML('beforeend','<button class="alt focus-history" type="button" data-ex-history="'+i+'">Historial <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7"/></svg></button>');
+      details.append(table);
+      details.querySelector('[data-ex-history]').addEventListener('click',()=>history(s,e,i));
+      summary.addEventListener('click',event=>{
+        if(s.finished||!pending(s,i))return;
+        event.preventDefault();
+        if(i===state.active)return;
+        cards.forEach(x=>x.details.open=false);
+        details.open=true;state.active=i;arrange(cards,agenda,more);renderFocus(cards,s);summary.focus();
+      });
+      return {card,details,table};
+    });
+    if(final?.tagName==='SECTION'){
+      const finishGroup=document.createElement('details');finishGroup.className='focus-finish';
+      finishGroup.open=s.finished||state.active===-1;
+      finishGroup.innerHTML='<summary>'+(s.finished?'Valoració i dades de la sessió':'Valoració final')+'</summary>';
+      const h=final.querySelector('h2');if(h)h.remove();
+      agenda.after(finishGroup);finishGroup.append(energy,final);
+    }
+    agenda.after(more);arrange(cards,agenda,more);if(addExercise?.matches('button'))more.after(addExercise);
+    renderFocus(cards,s);
+  };
+  const setBase=setv;
+  setv=function(i,j,k,v){
+    if(page!=='today'||!view.querySelector('.focus-exercise'))return setBase(i,j,k,v);
+    const s=current(),t=s.ex[i].sets[j],before=t[k];
+    t[k]=v;
+    if(!save()){t[k]=before;render();view.querySelector('[data-today-message]').textContent='No s’ha pogut desar el canvi.';return;}
+    if(k==='done'){
+      const beforeCard=view.querySelector('[data-ex-index="'+i+'"]'), wasOpen=beforeCard.querySelector('.focus-all').open;
+      const moved=!pending(s,i)&&state.active===i;
+      render();
+      if(wasOpen&&!moved){const n=view.querySelector('[data-ex-index="'+i+'"]');n.querySelector('details').open=true;n.querySelector('.focus-all').open=true;n.querySelectorAll('.sets')[j+1]?.querySelector('input[type="checkbox"]')?.focus();}
       return;
     }
-    const row=setRows(formCards()[i])[j],inputs=row?.querySelectorAll('input');
-    if(inputs?.length===4){inputs[0].value=t.w;inputs[1].value=t.r;inputs[2].value=t.e;}
-    sync(i);
-    status.textContent=action==='copy'?'Pes i repeticions copiats.':action[0]==='w'?'Pes: '+String(t.w).replace('.',',')+' kg.':action[0]==='r'?'Repeticions: '+t.r+'.':'RIR: '+t.e+'.';
-  }
-  const baseRender=render;
-  render=function(){
-    baseRender();
-    if(page==='today'&&!sportTypes.includes(type)&&type!=='Lliure'&&!current().finished)formCards().forEach((_,i)=>sync(i));
-  };
-  const baseSet=setv;
-  setv=function(i,j,k,v){
-    baseSet(i,j,k,v);
-    if(page==='today'&&!sportTypes.includes(type)&&type!=='Lliure')sync(i);
+    refreshCount();
+    if(i===state.active&&j===s.ex[i].sets.findIndex(x=>!x.done)){
+      const p=view.querySelector('.focus-panel'), input=p?.querySelector('[data-focus-field="'+k+'"]');if(input){input.value=decimal(v);input.setAttribute('aria-invalid','false');} if(p)syncSteps(p,t);
+    }
+    const a=view.querySelector('[data-agenda-replace]');if(a){a.disabled=hasData(s);view.querySelector('[data-agenda-move]').disabled=hasData(s);}
   };
 })();
 type=scheduled(date);
